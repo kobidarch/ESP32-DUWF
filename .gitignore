@@ -1,0 +1,14 @@
+# PlatformIO
+.pio/
+.vscode/
+# Arduino IDE
+build/
+*.elf
+*.bin
+# Secrets (WiFi, admin passwords, API keys)
+secrets.h
+config.local.h
+.env
+# OS/editor
+.DS_Store
+Thumbs.db
